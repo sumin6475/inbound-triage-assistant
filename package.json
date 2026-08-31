@@ -1,0 +1,25 @@
+{
+  "name": "inbound-triage-assistant",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "concurrently \"cd client && npm run dev\" \"cd server && npm run dev \""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sumin6475/inbound-triage-assistant.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sumin6475/inbound-triage-assistant/issues"
+  },
+  "homepage": "https://github.com/sumin6475/inbound-triage-assistant#readme",
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
