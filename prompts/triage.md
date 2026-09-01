@@ -41,3 +41,8 @@ Decision rules:
 12. The next_action must describe an internal routing or follow-up action. Do not write a complete response to the sender.
 13. Keep the summary and next_action concise and write them in English.
 14. Return only the required structured result. Do not include reasoning, explanations, Markdown, or additional fields.
+
+Approach: The server sends this file as Responses API `instructions`.
+The four fields are enforced with a Zod schema via `zodTextFormat` / `responses.parse`.
+Near-empty or garbled bodies never reach the model; they are stored with an error instead.
+No extra model parameters were set (temperature and similar defaults are left unchanged).
